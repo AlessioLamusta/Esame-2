@@ -1,0 +1,54 @@
+
+// Font usato in tutto il sito
+$font: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+//Soglie di breackpoint
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1024px;
+
+// Larghezza massima desktop
+$max-width-desktop: 1530px;
+
+//altezza header e nav
+$altezza-header-mobile: 100px; 
+$altezza-header-desktop: 120px;
+
+
+// altezza finestra main
+$altezza-finestra-main-mobile: 90vh;
+$altezza-finestra-main-desktop: 98vh;
+
+//Menù e sottomenu
+
+//Calcolo della larghezza dell'icona sottomenù
+$high-i-fas-bars-mobile: 40px;
+$widht-i-fas-bars-mobile: $high-i-fas-bars-mobile * 0.875; //altezza icona(font-size) * radio icona fas-bars
+
+$high-i-fas-bars-tablet: 60px;
+$widht-i-fas-bars-tablet: $high-i-fas-bars-tablet * 0.875; //altezza icona(font-size) * radio icona fas-bars
+
+// Lunghezza sottomenù
+$lunghezza-li-sottomenu-mobile: 170px;
+$lunghezza-li-sottomenu-tablet: 250px;
+
+
+// Colori di sfondo (sono usati anche per i testi)
+$bg-color: #ffffff;
+$bg-color-nav: #cececeb2;
+$bg-color-footer: #000;
+$bg-shadow-menu: #3e3e3ec6;
+$bg-finestra-main: #ffffff86;
+$bg-section: #e7e7e7;
+$bg-section-border: #bbbbbb;
+
+// Colori testo (sono usati anche per i testi)
+$primary-color: #207bd1;
+$text-shadow: 1px 1px 20px #fff;
+$text-color: #000;
+$color-paragrafo: #4a4a4a;
+
+// Colori link footer
+$link-footer-color: #e3e3e3;
+
+// Colori input
+$color-input-focus: lighten($primary-color, 20%);

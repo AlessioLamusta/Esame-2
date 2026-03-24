@@ -1,0 +1,436 @@
+@import "variabili";
+
+// Presente tutto il css delle parti comuni alle pagine come body, header e nav, main, pulsante "contattami", e footer
+
+// ATTENZIONE: TUTTE LE ICONE NON ESCONO SENZA CONNESSIONE INTERNET
+
+* {
+    box-sizing: border-box;
+}
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: $bg-color;
+    margin: 0;
+    font-family: $font;
+    min-height: 100vh;
+}
+
+// box contentente header+nav, main e sfondo
+.finestra-main {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: $altezza-header-mobile;
+    width: 100%;
+    min-height: calc($altezza-finestra-main-mobile + 20px); //serve ad avere lo sfondo ai bordi della section con border radius 20px, subito dopo la finestra-main
+    margin: 0;
+
+    .sfondo {
+        position: absolute;
+        height: 100%;
+        top: 0;
+        left: 0;
+        width: 100%;
+        overflow: hidden;
+        z-index: -1;
+
+        video {
+            height: 100%;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            object-fit: cover;
+            z-index: -1;
+        }
+    }
+
+    // Header con logo e nav
+    header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: $altezza-header-mobile;
+        display: flex;
+        justify-content: center;
+        background-color: $bg-color-nav;
+        z-index: 100;
+
+        .finestra-nav {
+            width: 100%;
+            display: flex;
+            padding: 0 20px;
+            margin: 0;
+            justify-content: space-between;
+            align-items: center;
+
+            .logo {
+                padding: 0;
+
+                a {
+                    display: block;
+                    padding: 0;
+
+                    img {
+                        height: 50px;
+                        width: auto;
+                        object-fit: cover;
+                    }
+                }
+            }
+
+            // Gestione Menu di Navigazione Mobile
+            nav.menu {
+                .menu-desktop {
+                    display: none;
+                }
+
+                .fa-bars {
+                    display: block;
+                    font-size: $high-i-fas-bars-mobile;
+                    width: 100%;
+                    cursor: pointer;
+                    color: $text-color;
+                }
+
+                // Sottomenu
+                .sottomenu {
+                    display: none;
+                    position: absolute;
+                    list-style: none;
+                    transform: translate(-$lunghezza-li-sottomenu-mobile+$widht-i-fas-bars-mobile, 0px);
+                    margin: 0;
+                    background-color: $bg-color;
+                    padding: 0;
+                    box-shadow: 5px 5px 10px 3px $bg-shadow-menu;
+
+                    li {
+                        width: $lunghezza-li-sottomenu-mobile;
+
+                        a {
+                            display: block;
+                            width: 100%;
+                            height: 100%;
+                            padding: 10px;
+                            color: $text-color;
+                            text-decoration: none;
+                            text-align: end;
+                            font-size: 20px;
+
+                            &:hover {
+                                background-color: $primary-color;
+                                color: $bg-color;
+                            }
+                        }
+
+                        &.contattami a {
+                            background-color: $primary-color;
+                            color: $bg-color;
+
+                            &:hover {
+                                color: $text-color;
+                            }
+                        }
+                    }
+                }
+
+                &:hover .sottomenu {
+                    display: block;
+                }
+            }
+
+        }
+    }
+
+    main {
+        height: calc($altezza-finestra-main-mobile - $altezza-header-mobile - 20px);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 4vh;
+        padding: 0 5%;
+        position: relative;
+    }
+
+}
+
+/* Pulsante Contattami */
+.btn {
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-block: 20px;
+
+    a {
+        font-size: clamp(0.8em, 4vw, 1.4em);
+        text-shadow: none;
+        text-decoration: none;
+        text-align: center;
+        display: block;
+        background-color: $primary-color;
+        color: $bg-color;
+        border: none;
+        border-radius: 10px;
+        padding: 10px;
+        box-shadow: 0px 3px 10px $bg-shadow-menu;
+        transition: ease-in-out 0.2s;
+
+        &:hover {
+            color: $primary-color;
+            background-color: $bg-color;
+        }
+    }
+}
+
+
+/*Footer*/
+
+footer {
+    width: 100%;
+    background-color: $bg-color-footer;
+    padding: 0;
+    margin: 0;
+    margin-top: auto;
+
+    .finestra-footer {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        padding: 20px;
+        font-size: 15px;
+        text-align: center;
+        max-width: 1700px;
+
+        p {
+            color: $primary-color;
+            font-weight: bold;
+        }
+
+        .logo {
+            padding: 0 10px;
+            width: 270px;
+
+            img {
+                width: 100%;
+            }
+        }
+
+        .testoFooter ul {
+            list-style: none;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 0;
+            color: $bg-color;
+
+            a {
+                text-decoration: none;
+                color: $bg-color;
+
+                &:hover {
+                    text-decoration: underline;
+                }
+            }
+
+            address {
+                display: inline;
+            }
+        }
+    }
+}
+
+// ################ LAYOUT TABLET ####################
+
+@media all and (min-width: $breakpoint-tablet) {
+    .finestra-main {
+
+        // HEADER e MENU
+        header {
+            .finestra-nav {
+                .logo {
+                    a {
+                        img {
+                            height: 70px;
+                        }
+                    }
+                }
+
+                nav.menu {
+                    .fa-bars {
+                        font-size: $high-i-fas-bars-tablet;
+                    }
+
+                    .sottomenu {
+                        transform: translate(-$lunghezza-li-sottomenu-tablet+$widht-i-fas-bars-tablet, 0px);
+
+                        li {
+                            width: $lunghezza-li-sottomenu-tablet;
+
+                            a {
+                                font-size: 25px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    // Pulsante Contattami
+    .btn {
+        margin-block: 40px;
+
+        a {
+            font-size: 25px;
+        }
+    }
+
+    // Footer
+    footer {
+        .finestra-footer {
+            flex-direction: row;
+            width: 100%;
+            max-width: 840px;
+            margin: 0 auto;
+
+            .logo {
+                width: 50%;
+                padding: 0;
+
+                img {
+                    width: 300px;
+                }
+            }
+
+            .testoFooter {
+                width: 50%;
+            }
+        }
+    }
+}
+
+
+
+
+
+
+// ################ LAYOUT DESKTOP ####################
+
+@media all and (min-width:$breakpoint-desktop) {
+
+    // Cambio il padding-top del body in quanto la grandezza dell'header è cambiata
+    .finestra-main {
+        padding-top: $altezza-header-desktop;
+        min-height: $altezza-finestra-main-desktop;
+
+
+        // HEADER
+        header {
+            height: $altezza-header-desktop;
+            padding: 30px;
+
+            .finestra-nav {
+                padding: 0;
+                margin: 0 auto;
+                max-width: $max-width-desktop;
+
+                .logo a img {
+                    height: 80px;
+                    width: auto;
+                }
+
+                nav.menu .fa-bars,
+                nav.menu .sottomenu,
+                nav.menu:hover .sottomenu {
+                    display: none;
+                }
+
+                // Menu Desktop
+                nav.menu .menu-desktop {
+                    display: flex;
+                    height: 90px;
+                    list-style: none;
+                    align-items: center;
+                    flex-direction: row;
+                    justify-content: flex-end;
+                    gap: 20px;
+                    padding: 0;
+                    margin: 0;
+
+                    li {
+                        width: 150px;
+
+                        a {
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            width: 100%;
+                            height: 100%;
+                            padding: 15px;
+                            color: $text-color;
+                            text-decoration: none;
+                            text-align: center;
+                            font-size: clamp(16px, 1vw, 40px);
+                            border-radius: 7px;
+                            background-color: $bg-color;
+                            border: 1px solid $text-color;
+
+                            &:hover {
+                                background-color: $primary-color;
+                                color: $bg-color;
+                            }
+                        }
+
+                        &.contattami a {
+                            background-color: $primary-color;
+                            color: $bg-color;
+
+                            &:hover {
+                                color: $text-color;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        main {
+            height: calc($altezza-finestra-main-desktop - $altezza-header-desktop - 20px);
+        }
+    }
+
+    .btn {
+        justify-content: flex-end;
+        margin-block: 40px;
+        a {
+            font-size: 25px;
+        }
+    }
+
+    // Footer
+    footer {
+        .finestra-footer {
+            flex-direction: row;
+            width: 100%;
+            max-width: $max-width-desktop;
+            font-size: clamp(18px, 1.5vw, 25px);
+
+            .logo {
+                img {
+                    width: 400px;
+                }
+            }
+        }
+
+    }
+}

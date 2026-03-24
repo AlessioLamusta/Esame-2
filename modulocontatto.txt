@@ -1,0 +1,10 @@
+
+Nome: João
+Cognome: Souza Silva
+E-Mail: teste@exemplo.us
+Telefono: 3121286800
+Oggetto: Oggetto richiesta
+Testo:
+Testo della richiesta
+
+------------------------------

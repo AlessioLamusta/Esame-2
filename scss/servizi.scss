@@ -1,0 +1,129 @@
+@import "variabili";
+
+$max-width-servizio-mobile:426px;
+
+$max-width-servizio-tablet: 650px;
+
+$max-width-servizio-desktop: 1500px;
+$max-width-img-desktop:450px;
+$max-width-button-desktop: 300px;
+
+// ######### MOBLE FIRST ###########
+.finestra-main{
+    background-color: $bg-finestra-main;
+    min-height: max-content;
+    padding-bottom: 20px;
+    .sfondo{
+        position: fixed;
+        height: 100%;
+        width: 100%;
+    }
+    main{
+        height: 100%;
+        padding: 0 10px;
+        gap: 0;
+        text-shadow: $text-shadow ;
+        h1{
+            width: 100%;
+            font-size: clamp(2em, 6vw, 3em);
+            text-align: center;
+            color: $primary-color;
+        }
+        ul.servizi{
+            list-style: none;
+            margin: 0;
+            padding:0;
+            gap: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            li.servizio{
+                scroll-margin-top:$altezza-header-desktop;
+                background-color: $bg-finestra-main;
+                border-radius: 10px;
+                padding-inline: 20px;
+                display: flex;
+                flex-direction: column;
+                justify-content: flex-start;
+                width: 100%;
+                max-width: $max-width-servizio-mobile;
+                h2{
+                    width: 100%;
+                    text-align: center;
+                    font-size: clamp(1.3em, 6vw, 1.9em);
+                }
+                img{
+                    width: 100%;
+                }
+                p{
+                    width: 100%;
+                    font-size: clamp(1.2em, 4vw, 1.5em);
+                    margin-bottom:0;
+                }
+            }
+        }
+    }
+}
+
+//############## LAYOUT TABLET ##############
+
+@media all and (min-width: $breakpoint-tablet) {
+.finestra-main{
+    main{
+        ul.servizi{
+            flex-direction: row;
+            flex-wrap: wrap;
+            align-items: stretch;
+            justify-content: center;
+            li.servizio{
+                max-width: $max-width-servizio-tablet;
+                
+            }
+        }
+    }
+}
+}
+
+// ############### LAYOUT DESKTOP ################
+@media all and (min-width: $breakpoint-desktop) {
+.finestra-main{
+    main{
+        margin-bottom: 70px;
+        padding-inline: 20px;
+        h1{
+            margin: 70px;
+        }
+        ul.servizi{
+            flex-direction: column;
+            gap: 70px;
+            li.servizio{
+                flex-direction: column;
+                padding-inline: 40px;
+                max-width: $max-width-servizio-desktop;
+                h2{
+                    text-align: center;
+                    margin-block: 40px;
+                    font-size: 2.2em;
+                }
+                .content{
+                    display: flex;
+                    flex-direction: row;
+                    justify-content: flex-start;
+                    align-items: flex-start;
+                    img{
+                        max-width: $max-width-img-desktop;
+                    }
+                    p{
+                        margin: 0;
+                        margin-inline: 20px;
+                        font-size: 2em;
+                        font-size: 1.7em;
+                    }
+                }
+
+                
+            }
+        }
+    }
+}
+}

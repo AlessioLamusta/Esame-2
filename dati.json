@@ -1,0 +1,97 @@
+{
+    "pathSfondo": "media/Sfondo.mp4",
+    "pathLogo": "media/logo.png",
+    "menu": [
+        {
+            "link": "chiSono.php",
+            "testo": "CHI SONO"
+        },
+        {
+            "link": "servizi.php",
+            "testo": "SERVIZI"
+        },
+        {
+            "link": "portfolio.php",
+            "testo": "PORTFOLIO"
+        },
+        {
+            "link": "contatti.php",
+            "testo": "CONTATTI"
+        }
+    ],
+    "address": "Via Mascarella,91 40126 Bologna(BO)",
+    "mail": "alexlamusta7799@gmail.com",
+    "telefono": "3490744011",
+    "miaFoto": "media/miaFoto.jpg",
+    "perche": [
+        {
+            "titolo": "Esperienza Utente Ottimale",
+            "descrizione": "Nei miei progetti uso il paradigma Mobile First. Parto da una visualizzazione mobile del sito, in quanto la maggior parte del traffico web di oggi su internet avviene su smartphone, e passo alle visualizzazioni su schermi più grandi come tablet o desktop in modo che il sito sia furibile e veloce su ogni dispositivo"
+        },
+        {
+            "titolo": "Codice Pulito e Scalabile",
+            "descrizione": "Progetto il codice sfruttando al meglio le variabili grafiche e l'organizzazione in moduli in modo che il sito sia anche facile da modificare abbattendo così le ore e i costi relativi alle varie modifiche nel tempo"
+        },
+        {
+            "titolo": "Velocità di Navigazione",
+            "descrizione": "I miei lavori sono caratterizzati da un'alta facilità d'utilizzo e velocità di navigazione. Tutto è studiato con precisione per soddisfare i potenziali clienti attraverso un sito veloce e e intuitivo"
+        }
+    ],
+    "servizi": [
+        {
+            "id": 1,
+            "titolo": "Sviluppo Front-End",
+            "immagine": "media/immagine-front-end.jpeg",
+            "testo": "Sviluppo di tutta la parte del sito che l'utente vede e con cui interagisce. Si parte da uno studio approfondito su quelle che sono le parti grafiche del sito come font del testo, palette dei colori eccetera. Dopo di che si vanno a creare le pagine con pulsanti, form di contatto e immagini con la possibilità di modificale atraverso Photoshop. Il tutto basato sulle tecniche di <strong>User Experience</strong> per rendere il tuo sito non solo bello da vedere ma anche facile da utilizzare, il che lo rende un vero e proprio strumento di marketing potente ed efficiente."
+        },
+        {
+            "id": 2,
+            "titolo": "Sviluppo Back-End",
+            "immagine": "media/immagine-back-end.jpeg",
+            "testo": "Sviluppo della logica di business utilizzando PHP come linguaggio di scripting lato server per elaborare ogni richiesta proveniente dal client. Il codice PHP riceve i dati, esegue gli algoritmi necessari e genera dinamicamente il contenuto, garantendo un'esecuzione rapida e una gestione efficiente delle risorse di memoria del server. Utilizzo PHP per interfacciare l'applicazione con il file system e i database, validando ogni input per <strong>prevenire vulnerabilità</strong> e assicurare che il flusso dei dati sia sempre integro e performante. Grazie alla natura modulare di questo linguaggio, scrivo script ottimizzati che rendono l'intera infrastruttura web reattiva, <strong>scalabile e pronta a gestire carichi di traffico elevati senza interruzioni.</strong>"
+        },
+        {
+            "id": 3,
+            "titolo": "Gestione Database",
+            "immagine": "media/immagine-database.jpeg",
+            "testo": "Gestisco l'interfaccia con il database implementando uno strato di astrazione che si occupa esclusivamente del ciclo di vita dei dati. Il mio servizio garantisce la <strong>massima integrità transazionale</strong>, assicurando che ogni operazione di scrittura o lettura sia atomica e sicura. Mi occupo di progettare schemi relazionali ottimizzati, definire vincoli di coerenza e normalizzare le tabelle per eliminare le ridondanze e massimizzare le performance di ricerca. Attraverso l'uso di query parametrizzate e procedure memorizzate, proteggo l'archivio da accessi non autorizzati, gestendo con precisione la concurrency e il recupero dei dati in caso di errore, così da offrire <strong>un'infrastruttura solida e scalabile</strong> per qualsiasi applicazione."
+        }
+    ],
+    "lavori": [
+        {
+            "id": 1,
+            "data": "Data",
+            "titolo": "Lavoro 1",
+            "immagine": "media/immagine-sfondo-lavoro.jpeg",
+            "testo": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Culpa hi repudiandae cum, exercitationem accusamus sunt eos quidem earum, quaerat ipsam fugiat cupiditate nemo! Alias mollitia incidunt aperiam aut, laborum ab."
+        },
+        {
+            "id": 2,
+            "data": "Data",
+            "titolo": "Lavoro 2",
+            "immagine": "media/immagine-lavoro-2.jpeg",
+            "testo": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Culpa hi repudiandae cum, exercitationem accusamus sunt eos quidem earum, quaerat ipsam fugiat cupiditate nemo! Alias mollitia incidunt aperiam aut, laborum ab."
+        },
+        {
+            "id": 3,
+            "data": "Data",
+            "titolo": "Lavoro 3",
+            "immagine": "media/immagine-lavoro-3.jpeg",
+            "testo": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Culpa hi repudiandae cum, exercitationem accusamus sunt eos quidem earum, quaerat ipsam fugiat cupiditate nemo! Alias mollitia incidunt aperiam aut, laborum ab."
+        },
+        {
+            "id": 4,
+            "data": "Data",
+            "titolo": "Lavoro 4",
+            "immagine": "media/immagine-lavoro-4.jpeg",
+            "testo": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Culpa hi repudiandae cum, exercitationem accusamus sunt eos quidem earum, quaerat ipsam fugiat cupiditate nemo! Alias mollitia incidunt aperiam aut, laborum ab."
+        },
+        {
+            "id": 5,
+            "data": "Data",
+            "titolo": "Lavoro 5",
+            "immagine": "media/immagine-lavoro-5.jpeg",
+            "testo": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Culpa hi repudiandae cum, exercitationem accusamus sunt eos quidem earum, quaerat ipsam fugiat cupiditate nemo! Alias mollitia incidunt aperiam aut, laborum ab."
+        }
+    ]
+}

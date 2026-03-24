@@ -1,0 +1,210 @@
+@import "variabili";
+
+$max-width-li-section-mobile: 490px;
+
+$max-width-main-tablet: 750px;
+$max-width-li-section-tablet: 360px;
+$width-button-section-tablet: 250px;
+
+$max-width-main-desktop: 1000px;
+$max-height-img-servizi-desktop:200px;
+$max-width-li-section-desktop:500px;
+
+
+// ############### MOBILE FIRST ################
+main {
+    width: 100%;
+    text-shadow: 0px 2px 5px $bg-color;
+    margin-inline: auto;
+
+    h1 {
+        font-size: clamp(2em, 2.2vh, 2.5em);
+        width: 100%;
+        margin: 0;
+        width: 100%;
+    }
+
+    p {
+        width: 100%;
+        display: none;
+    }
+
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    background-color: $bg-section;
+    justify-content: center;
+    align-items: center;
+    padding-inline: 5vw;
+    padding-bottom: 40px;
+    margin-top: -20px;
+    color: $color-paragrafo;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-top: 3px solid $bg-section-border;
+    font-size: 18px;
+
+    h2 {
+        width: 100%;
+        margin: 20px 0;
+        text-align: center;
+        color: $primary-color;
+        font-size: 1.5em;
+    }
+
+
+    &.servizi {
+        margin-bottom: 0;
+    }
+
+    ul {
+        margin: 0;
+        padding: 0;
+        list-style: none;
+        width: 100%;
+
+        li {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+
+            * {
+                width: 100%;
+                max-width: $max-width-li-section-mobile;
+            }
+
+            h3 {
+                text-align: center;
+            }
+
+            a {
+                display: block;
+                text-decoration: none;
+                color: $color-paragrafo;
+                transition: 0.2s ease-in-out;
+
+                &:hover {
+                    translate: 0 -10px;
+                    text-decoration: underline;
+                }
+
+                img {
+                    height: auto;
+                }
+            }
+        }
+    }
+}
+
+//############## LAYOUT TABLET ##############
+@media all and (min-width: $breakpoint-tablet) {
+
+    // MAIN
+    main {
+        max-width: $max-width-main-tablet;
+        padding: 0;
+
+        h1 {
+            font-size: clamp(32px, 5.5vh, 55px);
+            line-height: 1.1;
+        }
+
+        p {
+            display: block;
+            margin: 0;
+            padding: 10px;
+            background-color: $bg-color-nav;
+            font-size: clamp(18px, 2.2vh, 22px);
+        }
+
+        .btn {
+            justify-content: flex-start;
+            margin-block: 0;
+        }
+
+
+    }
+
+    section {
+        font-size: 20px;
+        padding: 0;
+        padding-bottom: 20px;
+        padding-inline: 10px;
+
+        ul {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+
+            li {
+                width: 45%;
+
+                * {
+                    max-width: $max-width-li-section-tablet;
+                }
+
+                p {
+                    margin: 0;
+                }
+
+                img {
+                    max-height: $max-height-img-servizi-desktop;
+                    min-height: $max-height-img-servizi-desktop;
+                }
+            }
+        }
+
+    }
+
+}
+
+// ############### LAYOUT DESKTOP ################
+@media all and (min-width: $breakpoint-desktop) {
+
+    // MAIN
+    main {
+
+        max-width: $max-width-main-desktop;
+        gap: 5vh;
+
+        h1 {
+            font-size: clamp(30px, 7vh, 50px);
+        }
+
+        p {
+            font-size: clamp(10px, 7vh, 20px);
+        }
+
+    }
+
+    section {
+        font-size: clamp(20px, 1.5vw, 35px);
+        padding-bottom: 20px;
+        padding-inline: 40px;
+        margin-bottom: 0;
+
+        h2 {
+            margin-block: 50px;
+        }
+
+        ul {
+            gap: 20px;
+
+            li {
+                width: 30%;
+                padding: 0;
+
+                * {
+                    max-width: $max-width-li-section-desktop;
+                }
+            }
+        }
+        .btn{
+            max-width: $max-width-desktop;
+        }
+    }
+}

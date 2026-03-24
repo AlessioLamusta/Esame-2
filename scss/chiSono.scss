@@ -1,0 +1,114 @@
+@import "variabili";
+
+$max-width-img-mobile: 250px;
+
+$max-width-main-tablet: 800px;
+
+$width-main-desktop: 90vw;
+$max-width-main-desktop: 1200px;
+$max-width-img-desktop: 300px;
+
+//########### MOBILE FIRST ############
+
+.finestra-main {
+    min-height: $altezza-finestra-main-mobile;
+    background-color: $bg-finestra-main;
+
+    main {
+        height: 100%;
+        gap: 0;
+        background-color: $bg-finestra-main;
+        border-radius: 10px;
+        margin: 30px;
+
+
+        h1 {
+            text-align: center;
+            font-size: clamp(2em, 6vw, 3em);
+            margin: 30px auto;
+            color: $primary-color;
+            padding: 10px 15px;
+        }
+
+        .content {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+            p {
+                width: 100%;
+                font-size: clamp(1.3em, 4vw, 1.5em);
+                max-width: 2*$max-width-img-mobile;
+                margin: 0;
+            }
+
+            img {
+                width: 40vw;
+                max-width: $max-width-img-mobile;
+                height: auto;
+                margin: 40px auto;
+                box-shadow: 0px 0px 10px $bg-shadow-menu;
+            }
+
+        }
+    }
+}
+
+//############## LAYOUT TABLET ##############
+
+@media all and (min-width: $breakpoint-tablet) {
+    .finestra-main {
+        justify-content: center;
+
+        main {
+            padding-inline: 0;
+            
+            .content {
+                max-width: $max-width-main-tablet;
+                flex-direction: row-reverse;
+                justify-content: center;
+                margin-inline: 10px;
+
+                img {
+                    width: 50%;
+                    margin: 30px;
+                }
+
+                p {
+                    font-size: 1.3em;
+                    width: 50%;
+                }
+            }
+        }
+    }
+}
+
+// ############### LAYOUT DESKTOP ################
+@media all and (min-width: $breakpoint-desktop) {
+    .finestra-main {
+        main {
+            width: $width-main-desktop;
+            max-width: $max-width-main-desktop;
+            padding-inline: 40px;
+            .content {
+                max-width: 100%;
+                gap: 5%;
+                margin: 0;
+
+                img {
+                    max-width: $max-width-img-desktop;
+                }
+
+                p {
+                    font-size: clamp(1.3em,2.3vw,1.7em);
+                    max-width: max-content;
+                }
+            }
+
+        }
+
+    }
+
+}
